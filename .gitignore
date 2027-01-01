@@ -1,0 +1,16 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Java / Spring Boot
+.gradle/
+**/build/
+**/target/
+
+# IDE and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
