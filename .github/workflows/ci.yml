@@ -23,10 +23,10 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: '25'
           cache: gradle
-      - name: Run backend tests
-        run: ./gradlew test jacocoTestReport
+      - name: Build backend and run tests
+        run: ./gradlew build jacocoTestReport
       - name: Summarize tests and coverage
         if: ${{ !cancelled() }}
         run: |

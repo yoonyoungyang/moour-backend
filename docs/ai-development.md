@@ -12,7 +12,7 @@ Superpowers의 작은 작업 계획, 테스트 우선, 실패 원인 분석, 독
 - 이슈·PR은 moour-issue와 [moour-pr](../.agents/skills/moour-pr/SKILL.md)를 따른다. PR 본문은 변경 사항·변경 이유·검증 결과 중심으로 작성하고, 상세 로그와 성과 측정은 원본 근거와 [ai-evaluation.md](ai-evaluation.md)에 따라 분리하여 기록한다.
 - main은 PR 필수, 강제 푸시·삭제 금지, GitHub Actions의 `backend` 검사 필수로 설정되어 있다. 우회 권한은 없으며 개발자가 최종 리뷰·머지한다.
 - CI는 PR 및 main push에서 실행한다. 같은 ref의 이전 실행은 취소하고 새 실행에서 전체 기본 검증을 수행한다. 작업 중 CI 완료를 반복 조회하지 않고 다른 작업을 진행하며 최종 머지 전 실제 결과를 확인한다.
-- Gradle 의존성 캐시를 사용하고 테스트와 JaCoCo 보고서를 한 번의 Gradle 호출로 생성한다. Actions Summary에서 테스트 수·라인 커버리지를 확인하고 리포트는 7일 보관한다. 커버리지 기준은 충분한 표본을 확보한 뒤 정한다.
+- Gradle 의존성 캐시를 사용하고 `./gradlew build jacocoTestReport`로 빌드·테스트·JaCoCo 보고서를 한 번에 실행한다. Actions Summary에서 테스트 수·라인 커버리지를 확인하고 리포트는 7일 보관한다. 커버리지 기준은 충분한 표본을 확보한 뒤 정한다.
 - 자동 머지·자동 배포 및 CI 권한 확대는 적용하지 않는다. 필수 검사 이름을 변경하려면 저장소 설정과 함께 변경해야 한다.
 
 ## 참고

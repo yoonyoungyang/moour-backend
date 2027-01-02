@@ -6,9 +6,11 @@
 
 ## 기술 스택
 
-- Java 17
-- Spring Boot 3.5.7
-- Gradle 8.14.3
+- Java 25 LTS (Temurin)
+- Spring Boot 4.2.1
+- Gradle 9.9.4 (Wrapper)
+
+Java 25의 Gradle 실행은 9.1 이상에서 공식 지원된다. 9.9.4는 보안 패치가 반영된 버전이며 Spring Boot 4.2.1의 공식 지원 범위에 해당한다.
 
 ## 실행 방법
 
@@ -19,7 +21,7 @@
 ## 검증
 
 ```bash
-./gradlew test
+./gradlew build
 ```
 
 ## 개발 방식
